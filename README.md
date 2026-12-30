@@ -67,4 +67,10 @@
 
 <img src="https://img.shields.io/badge/SQLD-2B4C7E?style=for-the-badge" alt="SQLD"> <img src="https://img.shields.io/badge/정보처리기사-2B4C7E?style=for-the-badge" alt="정보처리기사"> <img src="https://img.shields.io/badge/정보처리산업기사-2B4C7E?style=for-the-badge" alt="정보처리산업기사">
 
+<br>
+
+## 📫 Contact
+
+<a href="mailto:sudus1000@gmail.com"><img src="https://img.shields.io/badge/sudus1000%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="sudus1000@gmail.com"></a>
+
 </div>
