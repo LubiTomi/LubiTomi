@@ -29,11 +29,11 @@
 
 ## 📊 Project
 
-<h3>🎮 <a href="https://github.com/LubiTomi/STUDY/tree/main/week01_tft_placement">TFT, 무엇이 순위를 가르는가</a></h3>
+<h3>🎮 <a href="https://github.com/LubiTomi/Data-Analysis/tree/main/week01_tft_placement">TFT, 무엇이 순위를 가르는가</a></h3>
 
 게임 상위권 랭크 경기 <b>4,691판</b>으로 순위와 관련된 요인을 분석했습니다.
 
-<a href="https://github.com/LubiTomi/STUDY/tree/main/week01_tft_placement"><img src="https://raw.githubusercontent.com/LubiTomi/STUDY/main/week01_tft_placement/docs/images/3%EC%84%B1_%EB%A0%88%EB%B2%A8%EB%B3%84_%EC%88%9C%EB%B0%A9%EB%A5%A0.png" width="720" alt="3성 유닛 개수별 순방률 그래프"></a>
+<a href="https://github.com/LubiTomi/Data-Analysis/tree/main/week01_tft_placement"><img src="https://raw.githubusercontent.com/LubiTomi/Data-Analysis/main/week01_tft_placement/docs/images/3%EC%84%B1_%EB%A0%88%EB%B2%A8%EB%B3%84_%EC%88%9C%EB%B0%A9%EB%A5%A0.png" width="720" alt="3성 유닛 개수별 순방률 그래프"></a>
 
 <table>
 <tr>
@@ -43,7 +43,7 @@
 </tr>
 </table>
 
-매주 새 프로젝트를 <a href="https://github.com/LubiTomi/STUDY"><b>STUDY 저장소</b></a>에 추가합니다.
+매주 새 프로젝트를 <a href="https://github.com/LubiTomi/Data-Analysis"><b>Data-Analysis 저장소</b></a>에 추가합니다.
 
 <br>
 
