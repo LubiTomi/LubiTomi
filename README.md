@@ -71,6 +71,6 @@
 
 ## 📫 Contact
 
-<a href="mailto:sudus1000@gmail.com"><img src="https://img.shields.io/badge/sudus1000%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="sudus1000@gmail.com"></a>
+sudus1000@gmail.com
 
 </div>
